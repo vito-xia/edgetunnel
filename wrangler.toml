@@ -7,3 +7,4 @@ keep_vars = true
 #binding = "KV"			#KV绑定名默认不可修改
 #id = ""				#KV数据库id
 # pages deploy trigger 2026-11-28
+# redeploy for ADMIN env 2026-11-28
